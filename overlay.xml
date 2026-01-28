@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<repositories version="1.0">
+<repo priority="50" status="unofficial">
+	<name>coffee-overlay</name>
+	<description>Personal overlay for packages I use</description>
+	<homepage>https://github.com/Liam-Waaga/coffee-overlay</homepage>
+	<owner>
+		<email>coffee-overlay.yield997@passmail.com</email>
+		<name>Liam Waaga</name>
+	</owner>
+	<source type="git">git://github.com/Liam-Waaga/coffee-overlay.git</source>
+	<feed>https://github.com/Liam-Waaga/coffee-overlay/commits/master.atom</feed>
+</repo>
+</repositories>
